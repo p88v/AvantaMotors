@@ -5,5 +5,5 @@ data class Car(
     val brand: String,
     val model: String,
     val vin: String,
-    val isFavorite: Boolean,
+    val isFavorite: Boolean = false,
 )

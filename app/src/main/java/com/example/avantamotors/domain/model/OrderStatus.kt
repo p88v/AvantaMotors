@@ -1,6 +1,6 @@
 package com.example.avantamotors.domain.model
 
-enum class OrderStatus(status: String) {
+enum class OrderStatus(val status: String) {
     NEW("Ожидает"),
     IN_PROGRESS("В работе"),
     COMPLETED("Выполнен"),
